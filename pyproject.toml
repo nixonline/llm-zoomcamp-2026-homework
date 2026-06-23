@@ -1,0 +1,15 @@
+[project]
+name = "llm-zoomcamp-2026-homework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "gitsource>=0.0.5",
+    "jupyter>=1.1.1",
+    "minsearch>=0.1.1",
+    "openai>=2.43.0",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "toyaikit>=0.0.11",
+]
